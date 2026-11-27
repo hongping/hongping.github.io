@@ -215,6 +215,11 @@ exclude:
   - purgecss.js
   - rollup.config.js
   - "package*.json"
+  - node_modules
+  - tina
+  - package.json
+  - package-lock.json
+  - vendor
 
 jekyll-archives:
   enabled: [categories, tags]
