@@ -34,7 +34,7 @@ export default defineConfig({
     collections: [
       {
         name: 'post',
-        label: 'Posts',
+        label: 'posts',
         path: '_posts',
         format : 'md',
         ui: {
