@@ -55,7 +55,7 @@ jobs:
         run: npm ci
 
       - name: Build TinaCMS Admin
-        run: npx tinacms build
+        run: npx tinacms build --skip-cloud-checks
         env:
           NEXT_PUBLIC_TINA_CLIENT_ID: ${{ secrets.NEXT_PUBLIC_TINA_CLIENT_ID }}
           TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
