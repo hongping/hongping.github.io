@@ -13,7 +13,6 @@ _site
 
 # NPM dependencies
 node_modules
-package-lock.json
 
 # IDE configurations
 .idea
@@ -26,7 +25,6 @@ package-lock.json
 _sass/vendors
 assets/js/dist
 
-node_modules
 .env
 tina/__generated__
 admin/
