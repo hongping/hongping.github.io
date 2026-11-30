@@ -53,6 +53,12 @@ export default defineConfig({
           },
         },
         fields: [
+          {
+            name: "published",
+            label: "Published",
+            type: "boolean",
+            description: "Turn off to keep this post as a draft in Jekyll"
+          },
           { type: "string", name: "title", label: "Title", isTitle: true, required: true },
           { type: "datetime", name: "date", label: "Date", required: true },
           { type: "string", name: "categories", label: "Categories", list: true },
