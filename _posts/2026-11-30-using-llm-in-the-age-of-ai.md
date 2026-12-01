@@ -1,7 +1,7 @@
 ---
 title: From Vibe Coding to AI Workflow Engineering
 date: 2026-11-30
-published: false
+published: true
 ---
 As 2026 draws to a close, I find myself looking back at some of my posts from 2025, when I first started playing around with what we now commonly call vibe coding. 
 
